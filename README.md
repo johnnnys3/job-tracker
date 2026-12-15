@@ -4,7 +4,7 @@
 ![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=white)
-![License](https://img.shields.io/badge/license-unspecified-lightgrey)
+![CI](https://github.com/johnnnys3/job-tracker/actions/workflows/ci.yml/badge.svg)
 
 Job Tracker is a full-stack application for managing a job search pipeline. It helps users track applications, interviews, tags, status changes, notes, and analytics from one authenticated workspace.
 
@@ -27,8 +27,8 @@ Backend: NestJS 11, Prisma ORM, PostgreSQL, Passport JWT, bcrypt, class-validato
 ## Installation
 
 ```bash
-git clone https://github.com/johnnnys3/JOB-TRACKER.git
-cd JOB-TRACKER
+git clone https://github.com/johnnnys3/job-tracker.git
+cd job-tracker
 cp .env.example .env.local
 cp backend/.env.example backend/.env
 
@@ -62,12 +62,15 @@ npm run dev
 - Frontend: `http://localhost:3000`
 - Backend health: `http://localhost:3002/health`
 
-Tests:
+## Testing
 
 ```bash
-npm run test:frontend        # frontend
-cd backend && npm test -- --runInBand   # backend
+npm run lint                            # ESLint (next/core-web-vitals)
+npm run test:frontend                   # frontend smoke tests
+cd backend && npm test -- --runInBand   # backend Jest unit tests
 ```
+
+CI runs the same checks plus production builds for both apps on every push and pull request.
 
 See [DEPLOYMENT.md](./DEPLOYMENT.md) for production deployment (Vercel + Railway + Neon).
 
@@ -87,8 +90,4 @@ See [DEPLOYMENT.md](./DEPLOYMENT.md) for production deployment (Vercel + Railway
 
 ## Contributing
 
-Contributions are welcome. Fork the repository, create a feature branch, and open a pull request describing your changes.
-
-## License
-
-No license specified.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the branching, commit and pull request workflow.

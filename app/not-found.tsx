@@ -19,7 +19,7 @@ export default function NotFound() {
             <p className="text-sm font-semibold text-primary">404</p>
             <h1 className="mt-3 text-3xl font-bold text-foreground sm:text-4xl">This page wandered off your job search.</h1>
             <p className="mt-3 text-base leading-7 text-muted-foreground">
-              The page you're looking for doesn't exist or may have moved.
+              The page you&apos;re looking for doesn&apos;t exist or may have moved.
             </p>
             <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
               <Button asChild>

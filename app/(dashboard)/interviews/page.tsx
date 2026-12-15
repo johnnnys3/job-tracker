@@ -99,7 +99,7 @@ export default function InterviewsPage() {
           <div className="flex items-center justify-between gap-3">
             <h3 className="flex items-center gap-2 text-xl font-bold text-foreground">
               <CalendarDays className="h-5 w-5 text-primary" aria-hidden="true" />
-              Today's Schedule
+              Today&apos;s Schedule
             </h3>
             <Search className="h-4 w-4 text-muted-foreground" aria-hidden="true" />
           </div>
@@ -135,7 +135,7 @@ export default function InterviewsPage() {
                 <Progress label="Mock Sessions" value="60%" width="60%" />
                 <Progress label="Follow-ups" value="40%" width="40%" />
               </div>
-              <p className="mt-5 text-xs italic text-white/70">You have completed 12/14 prep modules for this week's interviews.</p>
+              <p className="mt-5 text-xs italic text-white/70">You have completed 12/14 prep modules for this week&apos;s interviews.</p>
             </CardContent>
           </Card>
         </aside>

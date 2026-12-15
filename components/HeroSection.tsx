@@ -59,7 +59,7 @@ export function HeroSection() {
           <div className="preview-topbar">
             <div>
               <p className="preview-title">Weekly Progress</p>
-              <p className="preview-subtitle">You're in the top 5% of active seekers</p>
+              <p className="preview-subtitle">You&apos;re in the top 5% of active seekers</p>
             </div>
             <div className="preview-active-pill">12 active</div>
           </div>

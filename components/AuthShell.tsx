@@ -82,7 +82,7 @@ export function AuthShell({ title, description, children, variant = 'login' }: A
             <User className="h-5 w-5" aria-hidden="true" />
           </div>
           <div>
-            <p className="text-sm font-bold text-foreground">"The best way to predict your future is to create it."</p>
+            <p className="text-sm font-bold text-foreground">&ldquo;The best way to predict your future is to create it.&rdquo;</p>
             <p className="mt-1 text-xs font-bold text-primary">CareerFlow Concierge</p>
           </div>
         </div>
